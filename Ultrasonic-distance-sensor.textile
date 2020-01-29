@@ -18,4 +18,21 @@ distance = MySensor.Get();</code></pre></br>
 If, for some reason, you want more accurate information from the sensor, you can use the 'GetAvg' method, which checks the distance many times, then gives you the average of them:
 <pre><code>distance = MySensor.GetAvg();</code></pre></br>
 As a Default, 'GetAvg()' checks the distance 5 times befor returns the average, however you can control the number of distance-checks that will be made by the sensor:
-<pre><code>distance = MySensor.GetAvg();</code></pre>
+<pre><code>distance = MySensor.GetAvg(8);
+//8 checks will be made# </code></pre>
+# <b>A simpler way to chek if you are about to crash into somthing</b></br>
+Instead of examining the danger of collision the long way, for example:</br>
+<pre><code>if(MySensor.Get() < 20.5)//if the distance is less then 20.5 sm
+{
+   *do somthing*
+}</code></pre></br>
+You can use the shorter way to check it:
+<pre><code>if(MySensor.Blocked())
+{
+   *do somthing*
+}
+//'Blocked(number)' will chek if the sensor is blocked after getting the average distance</code></pre></br>
+(Of course you can check if the sensor is also blocked by the method 'Activated' which can be used in all of the sensors).</br>
+The default distance, which if the distance measured is less than the sensor is considered blocked, is 10 sm. However, you can change it, like so:
+<pre><code>MySensor.StoppingDistance = 18;
+//will set the default distance to 18 sm</code></pre>
