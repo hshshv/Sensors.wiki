@@ -32,7 +32,7 @@ You can use the shorter way to check it:
    *do somthing*
 }
 //'Blocked(number)' will chek if the sensor is blocked after getting the average distance</code></pre></br>
-(Of course you can check if the sensor is also blocked by the method 'Activated' which can be used in all of the sensors).</br>
+(Of course you can check if the sensor is also blocked by the method 'Activated' which can be used in all of the sensors).</br></br>
 The default distance, which if the distance measured is less than the sensor is considered blocked, is 10 sm. However, you can change it, like so:
 <pre><code>MySensor.StoppingDistance = 18;
 //will set the default distance to 18 sm</code></pre>
