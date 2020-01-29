@@ -1,0 +1,5 @@
+Welcome to the Sensors wiki!
+Here in this Wiki you will find explanations on each sensor in the library, include how it works and how to use it.
+Hope yue will find this library usefull!
+
+#viva_la_beginners
